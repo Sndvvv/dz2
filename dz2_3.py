@@ -1,0 +1,6 @@
+print('Введите первый список')
+lst1 = list(input().split())
+print('Введите первый список')
+lst2 = list(input().split())
+same_el= set(lst1).intersection(set(lst2))
+print('Общие элементы: ', same_el)
